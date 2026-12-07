@@ -1,0 +1,116 @@
+{
+  "franchises": [
+    "Chennai Super Kings",
+    "Deccan Chargers",
+    "Delhi Capitals",
+    "Gujarat Lions",
+    "Gujarat Titans",
+    "Kochi Tuskers Kerala",
+    "Kolkata Knight Riders",
+    "Lucknow Super Giants",
+    "Mumbai Indians",
+    "Pune Warriors",
+    "Punjab Kings",
+    "Rajasthan Royals",
+    "Rising Pune Supergiant",
+    "Royal Challengers Bengaluru",
+    "Sunrisers Hyderabad"
+  ],
+  "models": {
+    "M0": {
+      "rhat_max": 1.003,
+      "ess_min": 1806.718,
+      "diverging": 0,
+      "test": {
+        "auc": 0.8969473698496283,
+        "log_loss": 0.4131048632039405,
+        "brier": 0.13500864874410992
+      },
+      "alpha_mean": -0.589,
+      "beta_means": {
+        "target": 0.419,
+        "balls_remaining": 1.156,
+        "runs_needed": -2.411,
+        "crr": 0.023,
+        "rrr": -6.907,
+        "wickets_in_hand": 1.022,
+        "toss_win": 0.144,
+        "inn1_wickets": -0.045
+      },
+      "pareto_k_gt_0.7": 1,
+      "pareto_k_nan": 114,
+      "pareto_k_max": 0.8787964352084507
+    },
+    "M1": {
+      "rhat_max": 1.006,
+      "ess_min": 705.02,
+      "diverging": 0,
+      "test": {
+        "auc": 0.890920416915477,
+        "log_loss": 0.4264688997900153,
+        "brier": 0.13974592920081444
+      },
+      "alpha_mean": -0.736,
+      "beta_means": {
+        "target": 0.304,
+        "balls_remaining": 1.151,
+        "runs_needed": -2.419,
+        "crr": 0.069,
+        "rrr": -7.028,
+        "wickets_in_hand": 1.042,
+        "toss_win": 0.128,
+        "inn1_wickets": -0.09
+      },
+      "pareto_k_gt_0.7": 1,
+      "pareto_k_nan": 117,
+      "pareto_k_max": 0.7784398695641735
+    },
+    "M2": {
+      "rhat_max": 1.006,
+      "ess_min": 777.464,
+      "diverging": 0,
+      "test": {
+        "auc": 0.8858882977760889,
+        "log_loss": 0.4375044523068857,
+        "brier": 0.14389830038212587
+      },
+      "alpha_mean": -0.503,
+      "beta_means": {
+        "target": 0.263,
+        "balls_remaining": 1.122,
+        "runs_needed": -2.432,
+        "crr": 0.07,
+        "rrr": -7.02,
+        "wickets_in_hand": 1.106,
+        "toss_win": 0.1,
+        "inn1_wickets": -0.127
+      },
+      "pareto_k_gt_0.7": 9,
+      "pareto_k_nan": 120,
+      "pareto_k_max": 0.8895962421824376
+    }
+  },
+  "loo": {
+    "M2": {
+      "rank": 0,
+      "elpd_loo": -6100.0,
+      "p_loo": 32.5,
+      "elpd_diff": 0.0,
+      "se": 65.0
+    },
+    "M1": {
+      "rank": 1,
+      "elpd_loo": -6200.0,
+      "p_loo": 20.3,
+      "elpd_diff": -140.0,
+      "se": 64.0
+    },
+    "M0": {
+      "rank": 2,
+      "elpd_loo": -6500.0,
+      "p_loo": 8.9,
+      "elpd_diff": -450.0,
+      "se": 64.0
+    }
+  }
+}
