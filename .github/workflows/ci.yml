@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install package with test and dev extras
+        run: pip install -e ".[test,dev]"
+      - name: Lint
+        run: ruff check
+      - name: Format check
+        run: ruff format --check
+      - name: Unit tests (not slow)
+        run: pytest -m "not slow"
+
+  slow:
+    # Integration tests: tiny sampled models (draws=50, tune=50,
+    # chains=2) plus the port check. The port check needs the
+    # 500 MB traces in results/fit_M{0,1,2}.nc, which are gitignored
+    # and therefore absent in a clean checkout — it skips (does not
+    # fail) when they are missing, so this job stays green here.
+    runs-on: ubuntu-latest
+    needs: test
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install package with test and dev extras
+        run: pip install -e ".[test,dev]"
+      - name: Slow tests (integration + port check)
+        run: pytest -m slow
