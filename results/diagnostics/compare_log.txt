@@ -1,0 +1,17 @@
+M0: loading trace + az.loo ...
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/arviz_stats/loo/loo_helper.py:1169: UserWarning: Estimated shape parameter of Pareto distribution is greater than 0.70 for one or more samples. You should consider using a more robust model, this is because importance sampling is less likely to work well if the marginal posterior and LOO posterior are very different. This is more likely to happen with a non-robust model and highly influential observations.
+  warnings.warn(
+M0: elpd=-6535.0
+M1: loading trace + az.loo ...
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/arviz_stats/loo/loo_helper.py:1169: UserWarning: Estimated shape parameter of Pareto distribution is greater than 0.70 for one or more samples. You should consider using a more robust model, this is because importance sampling is less likely to work well if the marginal posterior and LOO posterior are very different. This is more likely to happen with a non-robust model and highly influential observations.
+  warnings.warn(
+M1: elpd=-6221.2
+M2: loading trace + az.loo ...
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/arviz_stats/loo/loo_helper.py:1169: UserWarning: Estimated shape parameter of Pareto distribution is greater than 0.70 for one or more samples. You should consider using a more robust model, this is because importance sampling is less likely to work well if the marginal posterior and LOO posterior are very different. This is more likely to happen with a non-robust model and highly influential observations.
+  warnings.warn(
+M2: elpd=-6080.4
+    rank  elpd_diff   dse  p_worse diag_diff    diag_elpd     p    elpd    se  weight
+M2     0        0.0   0.0      NaN            9 k̂ > 0.70  32.5 -6100.0  65.0     1.0
+M1     1     -140.0  16.0      1.0            1 k̂ > 0.70  20.3 -6200.0  64.0     0.0
+M0     2     -450.0  29.0      1.0            1 k̂ > 0.70   8.9 -6500.0  64.0     0.0
+WROTE loo_compare.json

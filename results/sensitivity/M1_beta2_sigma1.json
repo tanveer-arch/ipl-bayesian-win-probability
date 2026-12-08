@@ -1,0 +1,88 @@
+{
+  "model": "M1",
+  "sweep": "beta",
+  "beta_sd": 2.0,
+  "sigma_sd": 1.0,
+  "sampling": {
+    "draws": 500,
+    "tune": 500,
+    "chains": 4,
+    "target_accept": 0.9,
+    "seed": 42
+  },
+  "franchises": [
+    "Chennai Super Kings",
+    "Deccan Chargers",
+    "Delhi Capitals",
+    "Gujarat Lions",
+    "Gujarat Titans",
+    "Kochi Tuskers Kerala",
+    "Kolkata Knight Riders",
+    "Lucknow Super Giants",
+    "Mumbai Indians",
+    "Pune Warriors",
+    "Punjab Kings",
+    "Rajasthan Royals",
+    "Rising Pune Supergiant",
+    "Royal Challengers Bengaluru",
+    "Sunrisers Hyderabad"
+  ],
+  "test": {
+    "auc": 0.89117302716103,
+    "log_loss": 0.42565904604869925,
+    "brier": 0.1395362944724021
+  },
+  "diagnostics": {
+    "rhat_max": 1.0087,
+    "ess_bulk_min": 285.6784,
+    "ess_tail_min": 409.1151,
+    "diverging": 0,
+    "alpha_mean": -0.832,
+    "beta_means": {
+      "target": 0.349,
+      "balls_remaining": 1.0743,
+      "runs_needed": -2.3557,
+      "crr": 0.0559,
+      "rrr": -7.8824,
+      "wickets_in_hand": 1.0288,
+      "toss_win": 0.1279,
+      "inn1_wickets": -0.0909
+    },
+    "beta_sd_post": {
+      "target": 0.0753,
+      "balls_remaining": 0.1388,
+      "runs_needed": 0.145,
+      "crr": 0.0337,
+      "rrr": 0.4243,
+      "wickets_in_hand": 0.0477,
+      "toss_win": 0.0224,
+      "inn1_wickets": 0.0279
+    },
+    "sigma_chase": {
+      "mean": 0.8835038298489069,
+      "sd": 0.19625835147488616,
+      "q025": 0.594393610411215,
+      "q50": 0.8536735862704564,
+      "q975": 1.3418050144434253
+    },
+    "eff_chase_mean": [
+      0.8717004219817405,
+      -1.2440339298290972,
+      -0.11159070417970464,
+      1.0913973327064068,
+      0.03565054076427197,
+      -0.6621103576811347,
+      0.10078706807414459,
+      -0.013547708129794502,
+      0.4965420145808315,
+      -1.709662159840861,
+      -0.010046171789185541,
+      0.4997219747961027,
+      0.5675706513716622,
+      0.24102397383678809,
+      -0.4320745659187568
+    ],
+    "eff_chase_sd_across_franchises_of_posterior_mean": 0.7276513458925098
+  },
+  "wall_seconds": 631.2
+}

@@ -1,0 +1,17 @@
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/arviz/__init__.py:110: MigrationWarning: arviz.InferenceData is no longer available on the arviz package; ArviZ now uses xarray's DataTree for the same role. See the migration guide: https://python.arviz.org/en/latest/user_guide/migration_guide.html#datatree
+  warnings.warn(
+train seasons 2008-2021 (14), franchises 15
+test season indices: [14, 15, 16, 17, 18]
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta, sigma_walk, sigma_init, eff_init, walk_increments]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 2555 seconds.
+The rhat statistic is larger than 1.01 for some parameters. This indicates problems during sampling. See https://arxiv.org/abs/1903.08008 for details
+The effective sample size per chain is smaller than 100 for some parameters.  A higher number is needed for reliable rhat and ess computation. See https://arxiv.org/abs/1903.08008 for details
+M3 NOT reliable by the pre-set bar (rhat_max=1.013, div=0): trace NOT saved
+M3 diagnostics written (trace decision done)
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/arviz_stats/loo/loo_helper.py:1169: UserWarning: Estimated shape parameter of Pareto distribution is greater than 0.70 for one or more samples. You should consider using a more robust model, this is because importance sampling is less likely to work well if the marginal posterior and LOO posterior are very different. This is more likely to happen with a non-robust model and highly influential observations.
+  warnings.warn(
+M3: rhat_max=1.013 ess_bulk_min=317 div=0 test={'auc': 0.8350312143748981, 'log_loss': 0.5003347243598929, 'brier': 0.16853866261036596, 'accuracy': 0.7487218045112782, 'ece': 0.0501266625610563, 'n': 6650} loo_elpd=-5533 sigma_walk mean=1.373

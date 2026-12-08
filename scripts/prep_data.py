@@ -17,11 +17,21 @@ Output: data/ipl_chase_states.csv (22,381 rows).
 Provenance: Cricsheet IPL ball-by-ball data (https://cricsheet.org),
 flattened and engineered by the BDS 'Live IPL Win-Probability Engine'
 project (src/01_parse_cricsheet.py, src/03_spark_features.py).
+
+The BDS processed tables are NOT in this repo: pass their directory
+with --bds-dir (or the IPL_BDS_DIR environment variable). The output
+defaults to the repo's data/ipl_chase_states.csv.
+
+Usage:
+  python scripts/prep_data.py --bds-dir /path/to/bds-ipl/data/processed
 """
+
+import argparse
+import os
+
 import pandas as pd
 
-BDS = "/home/hatch/workspace/bds-ipl/data/processed"
-OUT = "/home/hatch/workspace/pymc-ipl-notebook/data/ipl_chase_states.csv"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 RENAME = {
     "Delhi Daredevils": "Delhi Capitals",
@@ -32,11 +42,32 @@ RENAME = {
 
 
 def main():
-    cs = pd.read_parquet(f"{BDS}/chase_states.parquet")
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument(
+        "--bds-dir",
+        default=os.environ.get("IPL_BDS_DIR"),
+        help="Directory holding chase_states.parquet + deliveries.csv "
+        "(default: $IPL_BDS_DIR).",
+    )
+    ap.add_argument(
+        "--out",
+        default=os.path.join(ROOT, "data", "ipl_chase_states.csv"),
+        help="Output CSV path (default: data/ipl_chase_states.csv).",
+    )
+    args = ap.parse_args()
+    if not args.bds_dir:
+        ap.error(
+            "pass --bds-dir or set IPL_BDS_DIR: the BDS processed "
+            "tables are not in this repo"
+        )
+    bds = args.bds_dir
+    out = args.out
+
+    cs = pd.read_parquet(f"{bds}/chase_states.parquet")
     cs["match_id"] = cs["match_id"].astype(str)
 
     d = pd.read_csv(
-        f"{BDS}/deliveries.csv",
+        f"{bds}/deliveries.csv",
         usecols=["match_id", "innings", "inn_team"],
         dtype={"match_id": str},
     )
@@ -61,8 +92,8 @@ def main():
     # train/test split identical to the Spark logreg baseline (model_metrics.json)
     df["split"] = df["season_year"].apply(lambda y: "train" if y <= 2021 else "test")
 
-    df.to_csv(OUT, index=False)
-    print(f"wrote {OUT}: {df.shape[0]} rows, {df.shape[1]} cols")
+    df.to_csv(out, index=False)
+    print(f"wrote {out}: {df.shape[0]} rows, {df.shape[1]} cols")
     print("franchises:", df["chase_fran"].nunique())
     print("train/test:", (df["split"] == "train").sum(), (df["split"] == "test").sum())
     print("label rate:", round(df["label"].mean(), 3))

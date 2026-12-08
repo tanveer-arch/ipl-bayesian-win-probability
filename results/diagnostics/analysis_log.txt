@@ -1,0 +1,89 @@
+test rows=6650 label mean=0.5083
+--- M0: loading trace ---
+M0: diag rhat_max=1.003 ess_bulk_min=1807 ess_tail_min=2049 div=0
+M0: az.loo ...
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/arviz_stats/loo/loo_helper.py:1169: UserWarning: Estimated shape parameter of Pareto distribution is greater than 0.70 for one or more samples. You should consider using a more robust model, this is because importance sampling is less likely to work well if the marginal posterior and LOO posterior are very different. This is more likely to happen with a non-robust model and highly influential observations.
+  warnings.warn(
+M0: pareto k>0.7=1 nan=113 max_finite=0.777 elpd_loo=-6535.0
+M0: posterior-mean test probs ...
+M0: metrics {'auc': 0.8969473698496283, 'log_loss': 0.4131048632039405, 'brier': 0.13500864874410992, 'accuracy': 0.7995488721804511, 'ece': 0.05589947230804342, 'n': 6650, 'p_mean_sd_mean': 0.009122630063240352, 'p_mean_sd_median': 0.008607763581645082}
+M0: done in 125s
+--- M1: loading trace ---
+Traceback (most recent call last):
+  File "/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 3816, in get_loc
+    return self._engine.get_loc(casted_key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 172, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 201, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7726, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7734, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'hdi_3%'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/pymc-ipl-notebook-publish/scripts/analysis_calibration.py", line 235, in <module>
+    main()
+  File "/home/hatch/workspace/pymc-ipl-notebook-publish/scripts/analysis_calibration.py", line 144, in main
+    "hdi_3%": float(r["hdi_3%"]),
+                    ~^^^^^^^^^^
+  File "/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pandas/core/series.py", line 1102, in __getitem__
+    return self._get_value(key)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pandas/core/series.py", line 1189, in _get_value
+    loc = self.index.get_loc(label)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 3823, in get_loc
+    raise KeyError(key) from err
+KeyError: 'hdi_3%'
+test rows=6650 label mean=0.5083
+M0: metrics JSON exists, skipping
+--- M1: loading trace ---
+Traceback (most recent call last):
+  File "/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 3816, in get_loc
+    return self._engine.get_loc(casted_key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 172, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 201, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7726, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7734, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'hdi94_lb'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/pymc-ipl-notebook-publish/scripts/analysis_calibration.py", line 238, in <module>
+    main()
+  File "/home/hatch/workspace/pymc-ipl-notebook-publish/scripts/analysis_calibration.py", line 147, in main
+    "hdi_94_lb": float(r["hdi94_lb"]),
+                       ~^^^^^^^^^^^^
+  File "/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pandas/core/series.py", line 1102, in __getitem__
+    return self._get_value(key)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pandas/core/series.py", line 1189, in _get_value
+    loc = self.index.get_loc(label)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 3823, in get_loc
+    raise KeyError(key) from err
+KeyError: 'hdi94_lb'
+test rows=6650 label mean=0.5083
+M0: metrics JSON exists, skipping
+--- M1: loading trace ---
+M1: diag rhat_max=1.006 ess_bulk_min=705 ess_tail_min=930 div=0
+M1: az.loo ...
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/arviz_stats/loo/loo_helper.py:1169: UserWarning: Estimated shape parameter of Pareto distribution is greater than 0.70 for one or more samples. You should consider using a more robust model, this is because importance sampling is less likely to work well if the marginal posterior and LOO posterior are very different. This is more likely to happen with a non-robust model and highly influential observations.
+  warnings.warn(
+M1: pareto k>0.7=2 nan=116 max_finite=0.772 elpd_loo=-6221.2
+M1: posterior-mean test probs ...
+M1: metrics {'auc': 0.890920416915477, 'log_loss': 0.4264688997900153, 'brier': 0.13974592920081444, 'accuracy': 0.7947368421052632, 'ece': 0.05982367996253533, 'n': 6650, 'p_mean_sd_mean': 0.035148090854114966, 'p_mean_sd_median': 0.01531803023776701}
+M1: done in 160s
+--- M2: loading trace ---
+M2: diag rhat_max=1.006 ess_bulk_min=777 ess_tail_min=1195 div=0
+M2: az.loo ...
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/arviz_stats/loo/loo_helper.py:1169: UserWarning: Estimated shape parameter of Pareto distribution is greater than 0.70 for one or more samples. You should consider using a more robust model, this is because importance sampling is less likely to work well if the marginal posterior and LOO posterior are very different. This is more likely to happen with a non-robust model and highly influential observations.
+  warnings.warn(
+M2: pareto k>0.7=5 nan=120 max_finite=0.863 elpd_loo=-6080.4
+M2: posterior-mean test probs ...
+M2: metrics {'auc': 0.8858882977760889, 'log_loss': 0.4375044523068857, 'brier': 0.14389830038212587, 'accuracy': 0.7899248120300751, 'ece': 0.06480850587421573, 'n': 6650, 'p_mean_sd_mean': 0.055360766901148606, 'p_mean_sd_median': 0.02328098839706625}
+M2: done in 186s
+--- az.compare over M0/M1/M2 ---

@@ -1,0 +1,354 @@
+{
+  "model": "M2",
+  "diagnostics": {
+    "rhat_max": 1.006,
+    "ess_bulk_min": 777.464,
+    "ess_tail_min": 1195.053,
+    "divergences": 0,
+    "n_chains": 4,
+    "n_draws": 1000,
+    "worst_ess_bulk": [
+      {
+        "param": "eff_chase[13]",
+        "ess_bulk": 777.464,
+        "ess_tail": 1233.974,
+        "r_hat": 1.006
+      },
+      {
+        "param": "eff_chase[10]",
+        "ess_bulk": 818.826,
+        "ess_tail": 1221.937,
+        "r_hat": 1.006
+      },
+      {
+        "param": "eff_chase[6]",
+        "ess_bulk": 821.246,
+        "ess_tail": 1232.04,
+        "r_hat": 1.006
+      },
+      {
+        "param": "eff_chase[0]",
+        "ess_bulk": 831.443,
+        "ess_tail": 1301.994,
+        "r_hat": 1.006
+      },
+      {
+        "param": "eff_chase[11]",
+        "ess_bulk": 847.939,
+        "ess_tail": 1195.053,
+        "r_hat": 1.006
+      }
+    ],
+    "worst_rhat": [
+      {
+        "param": "eff_chase[0]",
+        "ess_bulk": 831.443,
+        "r_hat": 1.006
+      },
+      {
+        "param": "eff_chase[1]",
+        "ess_bulk": 893.254,
+        "r_hat": 1.006
+      },
+      {
+        "param": "eff_chase[3]",
+        "ess_bulk": 1076.464,
+        "r_hat": 1.006
+      },
+      {
+        "param": "eff_chase[6]",
+        "ess_bulk": 821.246,
+        "r_hat": 1.006
+      },
+      {
+        "param": "eff_chase[8]",
+        "ess_bulk": 862.496,
+        "r_hat": 1.006
+      }
+    ],
+    "eff_chase": {
+      "Chennai Super Kings": {
+        "mean": 0.95,
+        "eti_89_lb": 0.55,
+        "eti_89_ub": 1.318,
+        "ess_bulk": 831.443
+      },
+      "Deccan Chargers": {
+        "mean": -1.224,
+        "eti_89_lb": -1.656,
+        "eti_89_ub": -0.821,
+        "ess_bulk": 893.254
+      },
+      "Delhi Capitals": {
+        "mean": -0.154,
+        "eti_89_lb": -0.553,
+        "eti_89_ub": 0.21,
+        "ess_bulk": 862.934
+      },
+      "Gujarat Lions": {
+        "mean": 1.135,
+        "eti_89_lb": 0.659,
+        "eti_89_ub": 1.608,
+        "ess_bulk": 1076.464
+      },
+      "Gujarat Titans": {
+        "mean": -0.014,
+        "eti_89_lb": -1.435,
+        "eti_89_ub": 1.41,
+        "ess_bulk": 5194.428
+      },
+      "Kochi Tuskers Kerala": {
+        "mean": -0.547,
+        "eti_89_lb": -1.107,
+        "eti_89_ub": 0.009,
+        "ess_bulk": 1699.257
+      },
+      "Kolkata Knight Riders": {
+        "mean": 0.175,
+        "eti_89_lb": -0.221,
+        "eti_89_ub": 0.552,
+        "ess_bulk": 821.246
+      },
+      "Lucknow Super Giants": {
+        "mean": -0.04,
+        "eti_89_lb": -1.418,
+        "eti_89_ub": 1.336,
+        "ess_bulk": 4364.754
+      },
+      "Mumbai Indians": {
+        "mean": 0.44,
+        "eti_89_lb": 0.034,
+        "eti_89_ub": 0.816,
+        "ess_bulk": 862.496
+      },
+      "Pune Warriors": {
+        "mean": -1.711,
+        "eti_89_lb": -2.157,
+        "eti_89_ub": -1.286,
+        "ess_bulk": 1022.648
+      },
+      "Punjab Kings": {
+        "mean": 0.046,
+        "eti_89_lb": -0.363,
+        "eti_89_ub": 0.421,
+        "ess_bulk": 818.826
+      },
+      "Rajasthan Royals": {
+        "mean": 0.588,
+        "eti_89_lb": 0.18,
+        "eti_89_ub": 0.96,
+        "ess_bulk": 847.939
+      },
+      "Rising Pune Supergiant": {
+        "mean": 0.433,
+        "eti_89_lb": -0.025,
+        "eti_89_ub": 0.874,
+        "ess_bulk": 1183.073
+      },
+      "Royal Challengers Bengaluru": {
+        "mean": 0.297,
+        "eti_89_lb": -0.108,
+        "eti_89_ub": 0.673,
+        "ess_bulk": 777.464
+      },
+      "Sunrisers Hyderabad": {
+        "mean": -0.542,
+        "eti_89_lb": -0.949,
+        "eti_89_ub": -0.163,
+        "ess_bulk": 941.356
+      }
+    },
+    "eff_bowl": {
+      "Chennai Super Kings": {
+        "mean": -0.445,
+        "eti_89_lb": -0.848,
+        "eti_89_ub": -0.058,
+        "ess_bulk": 1070.801
+      },
+      "Deccan Chargers": {
+        "mean": 0.072,
+        "eti_89_lb": -0.353,
+        "eti_89_ub": 0.464,
+        "ess_bulk": 1138.653
+      },
+      "Delhi Capitals": {
+        "mean": -0.213,
+        "eti_89_lb": -0.618,
+        "eti_89_ub": 0.171,
+        "ess_bulk": 1094.695
+      },
+      "Gujarat Lions": {
+        "mean": 2.446,
+        "eti_89_lb": 1.927,
+        "eti_89_ub": 3.02,
+        "ess_bulk": 1828.031
+      },
+      "Gujarat Titans": {
+        "mean": -0.013,
+        "eti_89_lb": -1.427,
+        "eti_89_ub": 1.388,
+        "ess_bulk": 4447.915
+      },
+      "Kochi Tuskers Kerala": {
+        "mean": -0.102,
+        "eti_89_lb": -0.626,
+        "eti_89_ub": 0.405,
+        "ess_bulk": 1761.33
+      },
+      "Kolkata Knight Riders": {
+        "mean": -0.196,
+        "eti_89_lb": -0.612,
+        "eti_89_ub": 0.19,
+        "ess_bulk": 1096.372
+      },
+      "Lucknow Super Giants": {
+        "mean": -0.004,
+        "eti_89_lb": -1.39,
+        "eti_89_ub": 1.36,
+        "ess_bulk": 3788.978
+      },
+      "Mumbai Indians": {
+        "mean": -0.721,
+        "eti_89_lb": -1.122,
+        "eti_89_ub": -0.344,
+        "ess_bulk": 1083.802
+      },
+      "Pune Warriors": {
+        "mean": 0.237,
+        "eti_89_lb": -0.206,
+        "eti_89_ub": 0.658,
+        "ess_bulk": 1294.524
+      },
+      "Punjab Kings": {
+        "mean": -0.107,
+        "eti_89_lb": -0.515,
+        "eti_89_ub": 0.276,
+        "ess_bulk": 1081.801
+      },
+      "Rajasthan Royals": {
+        "mean": -0.237,
+        "eti_89_lb": -0.636,
+        "eti_89_ub": 0.153,
+        "ess_bulk": 1128.396
+      },
+      "Rising Pune Supergiant": {
+        "mean": -0.361,
+        "eti_89_lb": -0.814,
+        "eti_89_ub": 0.079,
+        "ess_bulk": 1357.892
+      },
+      "Royal Challengers Bengaluru": {
+        "mean": -0.015,
+        "eti_89_lb": -0.41,
+        "eti_89_ub": 0.37,
+        "ess_bulk": 1104.813
+      },
+      "Sunrisers Hyderabad": {
+        "mean": -0.5,
+        "eti_89_lb": -0.899,
+        "eti_89_ub": -0.108,
+        "ess_bulk": 1124.7
+      }
+    },
+    "sigma_chase_mean": 0.876,
+    "sigma_chase_eti89": [
+      0.629,
+      1.203
+    ],
+    "sigma_bowl_mean": 0.845,
+    "sigma_bowl_eti89": [
+      0.585,
+      1.167
+    ],
+    "pareto_k": {
+      "k_gt_0.7": 5,
+      "k_nan": 120,
+      "k_max_finite": 0.8628549198145411,
+      "elpd_loo": -6080.448985418669,
+      "p_loo": 32.53755612277084,
+      "se": 64.6890162485606
+    }
+  },
+  "test_metrics": {
+    "auc": 0.8858882977760889,
+    "log_loss": 0.4375044523068857,
+    "brier": 0.14389830038212587,
+    "accuracy": 0.7899248120300751,
+    "ece": 0.06480850587421573,
+    "n": 6650,
+    "p_mean_sd_mean": 0.055360766901148606,
+    "p_mean_sd_median": 0.02328098839706625
+  },
+  "calibration": [
+    {
+      "bin_lo": 0.0,
+      "bin_hi": 0.1,
+      "n": 1631,
+      "mean_predicted": 0.03276295760681308,
+      "observed_rate": 0.061925199264255056
+    },
+    {
+      "bin_lo": 0.1,
+      "bin_hi": 0.2,
+      "n": 702,
+      "mean_predicted": 0.14748848079078183,
+      "observed_rate": 0.26638176638176636
+    },
+    {
+      "bin_lo": 0.2,
+      "bin_hi": 0.30000000000000004,
+      "n": 523,
+      "mean_predicted": 0.24910720238418804,
+      "observed_rate": 0.3690248565965583
+    },
+    {
+      "bin_lo": 0.30000000000000004,
+      "bin_hi": 0.4,
+      "n": 472,
+      "mean_predicted": 0.34672401781842493,
+      "observed_rate": 0.4809322033898305
+    },
+    {
+      "bin_lo": 0.4,
+      "bin_hi": 0.5,
+      "n": 431,
+      "mean_predicted": 0.44948738938093735,
+      "observed_rate": 0.5452436194895591
+    },
+    {
+      "bin_lo": 0.5,
+      "bin_hi": 0.6000000000000001,
+      "n": 442,
+      "mean_predicted": 0.5515454851991165,
+      "observed_rate": 0.667420814479638
+    },
+    {
+      "bin_lo": 0.6000000000000001,
+      "bin_hi": 0.7000000000000001,
+      "n": 450,
+      "mean_predicted": 0.650112462405823,
+      "observed_rate": 0.7311111111111112
+    },
+    {
+      "bin_lo": 0.7000000000000001,
+      "bin_hi": 0.8,
+      "n": 458,
+      "mean_predicted": 0.7504048944992082,
+      "observed_rate": 0.7925764192139738
+    },
+    {
+      "bin_lo": 0.8,
+      "bin_hi": 0.9,
+      "n": 515,
+      "mean_predicted": 0.8554549698586418,
+      "observed_rate": 0.8854368932038835
+    },
+    {
+      "bin_lo": 0.9,
+      "bin_hi": 1.0,
+      "n": 1026,
+      "mean_predicted": 0.9588750553467308,
+      "observed_rate": 0.9688109161793372
+    }
+  ]
+}

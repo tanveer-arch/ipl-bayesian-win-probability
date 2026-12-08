@@ -1,0 +1,258 @@
+rows=22381 train=15731
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 191 seconds.
+DONE grouped5/M0/fold0: {'auc': 0.8838202797916879, 'log_loss': 0.4142412612515388, 'brier': 0.13742027387727385, 'accuracy': 0.7865989202921563, 'ece': 0.03297504865926623, 'n': 3149} rhat=1.002 ess_min=643 div=0 in 209s
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta, sigma_chase, eff_chase]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 332 seconds.
+The rhat statistic is larger than 1.01 for some parameters. This indicates problems during sampling. See https://arxiv.org/abs/1903.08008 for details
+The effective sample size per chain is smaller than 100 for some parameters.  A higher number is needed for reliable rhat and ess computation. See https://arxiv.org/abs/1903.08008 for details
+DONE grouped5/M1/fold0: {'auc': 0.8915247625855203, 'log_loss': 0.4014958801995897, 'brier': 0.1320142832234661, 'accuracy': 0.8021594156875198, 'ece': 0.03792130911683713, 'n': 3149} rhat=1.018 ess_min=333 div=0 in 346s
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta, sigma_chase, eff_chase, sigma_bowl, eff_bowl]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 680 seconds.
+The rhat statistic is larger than 1.01 for some parameters. This indicates problems during sampling. See https://arxiv.org/abs/1903.08008 for details
+DONE grouped5/M2/fold0: {'auc': 0.8766335137343, 'log_loss': 0.44026807589124234, 'brier': 0.13753197047284507, 'accuracy': 0.7967608764687202, 'ece': 0.05315603589254326, 'n': 3149} rhat=1.011 ess_min=422 div=0 in 697s
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 202 seconds.
+DONE grouped5/M0/fold1: {'auc': 0.8988796964610322, 'log_loss': 0.3968840063632659, 'brier': 0.12933034325753714, 'accuracy': 0.8130365659777424, 'ece': 0.04335262398164004, 'n': 3145} rhat=1.005 ess_min=954 div=0 in 214s
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta, sigma_chase, eff_chase]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 290 seconds.
+The rhat statistic is larger than 1.01 for some parameters. This indicates problems during sampling. See https://arxiv.org/abs/1903.08008 for details
+The effective sample size per chain is smaller than 100 for some parameters.  A higher number is needed for reliable rhat and ess computation. See https://arxiv.org/abs/1903.08008 for details
+DONE grouped5/M1/fold1: {'auc': 0.9079533295887365, 'log_loss': 0.38001431614486286, 'brier': 0.12488024337880663, 'accuracy': 0.8143084260731319, 'ece': 0.044613951487702606, 'n': 3145} rhat=1.014 ess_min=285 div=0 in 304s
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta, sigma_chase, eff_chase, sigma_bowl, eff_bowl]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 514 seconds.
+The effective sample size per chain is smaller than 100 for some parameters.  A higher number is needed for reliable rhat and ess computation. See https://arxiv.org/abs/1903.08008 for details
+DONE grouped5/M2/fold1: {'auc': 0.9057834597809249, 'log_loss': 0.3824527520214437, 'brier': 0.12610735971087442, 'accuracy': 0.8171701112877583, 'ece': 0.031179193722892833, 'n': 3145} rhat=1.010 ess_min=376 div=0 in 527s
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 181 seconds.
+DONE grouped5/M0/fold2: {'auc': 0.8707644762604314, 'log_loss': 0.44132467067367315, 'brier': 0.14849684261626706, 'accuracy': 0.7748491584630042, 'ece': 0.04847179443489396, 'n': 3149} rhat=1.003 ess_min=926 div=0 in 191s
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta, sigma_chase, eff_chase]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 317 seconds.
+The rhat statistic is larger than 1.01 for some parameters. This indicates problems during sampling. See https://arxiv.org/abs/1903.08008 for details
+The effective sample size per chain is smaller than 100 for some parameters.  A higher number is needed for reliable rhat and ess computation. See https://arxiv.org/abs/1903.08008 for details
+DONE grouped5/M1/fold2: {'auc': 0.8742258569312368, 'log_loss': 0.43287979286760725, 'brier': 0.14503329862017167, 'accuracy': 0.7796125754207684, 'ece': 0.04905703994354153, 'n': 3149} rhat=1.013 ess_min=281 div=0 in 330s
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta, sigma_chase, eff_chase, sigma_bowl, eff_bowl]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 553 seconds.
+The rhat statistic is larger than 1.01 for some parameters. This indicates problems during sampling. See https://arxiv.org/abs/1903.08008 for details
+The effective sample size per chain is smaller than 100 for some parameters.  A higher number is needed for reliable rhat and ess computation. See https://arxiv.org/abs/1903.08008 for details
+DONE grouped5/M2/fold2: {'auc': 0.8569328744363076, 'log_loss': 0.4636039324379207, 'brier': 0.15607773887384724, 'accuracy': 0.765639885677993, 'ece': 0.06647687738871538, 'n': 3149} rhat=1.012 ess_min=395 div=0 in 568s
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 196 seconds.
+DONE grouped5/M0/fold3: {'auc': 0.8646064922288377, 'log_loss': 0.44600896510591914, 'brier': 0.1507749235338736, 'accuracy': 0.7649491094147582, 'ece': 0.04479213843199909, 'n': 3144} rhat=1.004 ess_min=883 div=0 in 207s
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta, sigma_chase, eff_chase]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 303 seconds.
+The rhat statistic is larger than 1.01 for some parameters. This indicates problems during sampling. See https://arxiv.org/abs/1903.08008 for details
+The effective sample size per chain is smaller than 100 for some parameters.  A higher number is needed for reliable rhat and ess computation. See https://arxiv.org/abs/1903.08008 for details
+DONE grouped5/M1/fold3: {'auc': 0.8632259067378708, 'log_loss': 0.44836520696129195, 'brier': 0.15049437315524453, 'accuracy': 0.7779898218829516, 'ece': 0.05089463879236076, 'n': 3144} rhat=1.017 ess_min=266 div=0 in 318s
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta, sigma_chase, eff_chase, sigma_bowl, eff_bowl]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 602 seconds.
+The rhat statistic is larger than 1.01 for some parameters. This indicates problems during sampling. See https://arxiv.org/abs/1903.08008 for details
+DONE grouped5/M2/fold3: {'auc': 0.8639409477565996, 'log_loss': 0.4557578133804121, 'brier': 0.15081046061519682, 'accuracy': 0.77735368956743, 'ece': 0.05503421188380089, 'n': 3144} rhat=1.014 ess_min=521 div=0 in 621s
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 196 seconds.
+DONE grouped5/M0/fold4: {'auc': 0.9029059508150724, 'log_loss': 0.3998552025464962, 'brier': 0.1293122082364446, 'accuracy': 0.8104325699745547, 'ece': 0.04549090406952811, 'n': 3144} rhat=1.006 ess_min=936 div=0 in 206s
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta, sigma_chase, eff_chase]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 337 seconds.
+The rhat statistic is larger than 1.01 for some parameters. This indicates problems during sampling. See https://arxiv.org/abs/1903.08008 for details
+The effective sample size per chain is smaller than 100 for some parameters.  A higher number is needed for reliable rhat and ess computation. See https://arxiv.org/abs/1903.08008 for details
+DONE grouped5/M1/fold4: {'auc': 0.9025424484771422, 'log_loss': 0.3964553912223743, 'brier': 0.1286503646189302, 'accuracy': 0.8094783715012722, 'ece': 0.03312561880441177, 'n': 3144} rhat=1.011 ess_min=379 div=0 in 350s
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta, sigma_chase, eff_chase, sigma_bowl, eff_bowl]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 491 seconds.
+The rhat statistic is larger than 1.01 for some parameters. This indicates problems during sampling. See https://arxiv.org/abs/1903.08008 for details
+DONE grouped5/M2/fold4: {'auc': 0.8970783575614163, 'log_loss': 0.40273033831390537, 'brier': 0.13114923650867158, 'accuracy': 0.8104325699745547, 'ece': 0.025646295273030882, 'n': 3144} rhat=1.013 ess_min=510 div=0 in 501s
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 92 seconds.
+DONE forward/M0/test2019: {'auc': 0.8716313999887596, 'log_loss': 0.43033259335145163, 'brier': 0.14715580464836703, 'accuracy': 0.7571035747021082, 'ece': 0.07474346347415886, 'n': 1091} rhat=1.005 ess_min=948 div=0 in 97s
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta, sigma_chase, eff_chase, sigma_bowl, eff_bowl]
+rows=22381 train=15731
+SKIP grouped5/M0/fold0: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M0_fold0.json exists
+SKIP grouped5/M1/fold0: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M1_fold0.json exists
+SKIP grouped5/M2/fold0: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M2_fold0.json exists
+SKIP grouped5/M0/fold1: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M0_fold1.json exists
+SKIP grouped5/M1/fold1: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M1_fold1.json exists
+SKIP grouped5/M2/fold1: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M2_fold1.json exists
+SKIP grouped5/M0/fold2: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M0_fold2.json exists
+SKIP grouped5/M1/fold2: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M1_fold2.json exists
+SKIP grouped5/M2/fold2: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M2_fold2.json exists
+SKIP grouped5/M0/fold3: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M0_fold3.json exists
+SKIP grouped5/M1/fold3: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M1_fold3.json exists
+SKIP grouped5/M2/fold3: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M2_fold3.json exists
+SKIP grouped5/M0/fold4: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M0_fold4.json exists
+SKIP grouped5/M1/fold4: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M1_fold4.json exists
+SKIP grouped5/M2/fold4: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M2_fold4.json exists
+SKIP forward/M0/test2019: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/forward_M0_test2019.json exists
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta, sigma_chase, eff_chase, sigma_bowl, eff_bowl]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 1112 seconds.
+DONE forward/M2/test2019: {'auc': 0.8549183667734501, 'log_loss': 0.4575622799493459, 'brier': 0.1587078915286453, 'accuracy': 0.7396883593033914, 'ece': 0.08478625365493285, 'n': 1091} rhat=1.007 ess_min=515 div=0 in 1162s
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 448 seconds.
+DONE forward/M0/test2020: {'auc': 0.910902571632247, 'log_loss': 0.37471646873102793, 'brier': 0.12119075355150677, 'accuracy': 0.8229755178907722, 'ece': 0.0502912221400888, 'n': 1062} rhat=1.005 ess_min=928 div=0 in 479s
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta, sigma_chase, eff_chase, sigma_bowl, eff_bowl]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 1183 seconds.
+The rhat statistic is larger than 1.01 for some parameters. This indicates problems during sampling. See https://arxiv.org/abs/1903.08008 for details
+The effective sample size per chain is smaller than 100 for some parameters.  A higher number is needed for reliable rhat and ess computation. See https://arxiv.org/abs/1903.08008 for details
+DONE forward/M2/test2020: {'auc': 0.9077141874230834, 'log_loss': 0.38101003609026546, 'brier': 0.12330099754365743, 'accuracy': 0.82015065913371, 'ece': 0.05573693692280132, 'n': 1062} rhat=1.013 ess_min=395 div=0 in 1205s
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 355 seconds.
+DONE forward/M0/test2021: {'auc': 0.873577202243484, 'log_loss': 0.42764645637614945, 'brier': 0.1370420419773447, 'accuracy': 0.8054298642533937, 'ece': 0.020845977957937023, 'n': 1105} rhat=1.003 ess_min=891 div=0 in 374s
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta, sigma_chase, eff_chase, sigma_bowl, eff_bowl]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 1326 seconds.
+The rhat statistic is larger than 1.01 for some parameters. This indicates problems during sampling. See https://arxiv.org/abs/1903.08008 for details
+The effective sample size per chain is smaller than 100 for some parameters.  A higher number is needed for reliable rhat and ess computation. See https://arxiv.org/abs/1903.08008 for details
+DONE forward/M2/test2021: {'auc': 0.8741958099637083, 'log_loss': 0.4267921578717792, 'brier': 0.13832845411718525, 'accuracy': 0.8036199095022625, 'ece': 0.026186306200010768, 'n': 1105} rhat=1.015 ess_min=372 div=0 in 1354s
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 632 seconds.
+DONE loso/M0/hold2022: {'auc': 0.8925321448696275, 'log_loss': 0.41611663118953407, 'brier': 0.1346613994203118, 'accuracy': 0.804005722460658, 'ece': 0.0337894397507895, 'n': 1398} rhat=1.005 ess_min=1058 div=0 in 663s
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta, sigma_chase, eff_chase, sigma_bowl, eff_bowl]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 1291 seconds.
+The rhat statistic is larger than 1.01 for some parameters. This indicates problems during sampling. See https://arxiv.org/abs/1903.08008 for details
+The effective sample size per chain is smaller than 100 for some parameters.  A higher number is needed for reliable rhat and ess computation. See https://arxiv.org/abs/1903.08008 for details
+DONE loso/M2/hold2022: {'auc': 0.8942041903591004, 'log_loss': 0.4115116910063798, 'brier': 0.13380688493934895, 'accuracy': 0.8068669527896996, 'ece': 0.03586749854829257, 'n': 1398} rhat=1.014 ess_min=377 div=0 in 1320s
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta]
+rows=22381 train=15731
+SKIP grouped5/M0/fold0: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M0_fold0.json exists
+SKIP grouped5/M1/fold0: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M1_fold0.json exists
+SKIP grouped5/M2/fold0: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M2_fold0.json exists
+SKIP grouped5/M0/fold1: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M0_fold1.json exists
+SKIP grouped5/M1/fold1: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M1_fold1.json exists
+SKIP grouped5/M2/fold1: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M2_fold1.json exists
+SKIP grouped5/M0/fold2: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M0_fold2.json exists
+SKIP grouped5/M1/fold2: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M1_fold2.json exists
+SKIP grouped5/M2/fold2: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M2_fold2.json exists
+SKIP grouped5/M0/fold3: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M0_fold3.json exists
+SKIP grouped5/M1/fold3: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M1_fold3.json exists
+SKIP grouped5/M2/fold3: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M2_fold3.json exists
+SKIP grouped5/M0/fold4: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M0_fold4.json exists
+SKIP grouped5/M1/fold4: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M1_fold4.json exists
+SKIP grouped5/M2/fold4: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M2_fold4.json exists
+SKIP forward/M0/test2019: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/forward_M0_test2019.json exists
+SKIP forward/M2/test2019: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/forward_M2_test2019.json exists
+SKIP forward/M0/test2020: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/forward_M0_test2020.json exists
+SKIP forward/M2/test2020: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/forward_M2_test2020.json exists
+SKIP forward/M0/test2021: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/forward_M0_test2021.json exists
+SKIP forward/M2/test2021: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/forward_M2_test2021.json exists
+SKIP loso/M0/hold2022: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/loso_M0_hold2022.json exists
+SKIP loso/M2/hold2022: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/loso_M2_hold2022.json exists
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 270 seconds.
+The rhat statistic is larger than 1.01 for some parameters. This indicates problems during sampling. See https://arxiv.org/abs/1903.08008 for details
+DONE loso/M0/hold2023: {'auc': 0.8384245713992403, 'log_loss': 0.5026201917431722, 'brier': 0.1678338841052436, 'accuracy': 0.7565406976744186, 'ece': 0.07685762923711201, 'n': 1376} rhat=1.013 ess_min=995 div=0 in 284s
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta, sigma_chase, eff_chase, sigma_bowl, eff_bowl]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 946 seconds.
+The rhat statistic is larger than 1.01 for some parameters. This indicates problems during sampling. See https://arxiv.org/abs/1903.08008 for details
+The effective sample size per chain is smaller than 100 for some parameters.  A higher number is needed for reliable rhat and ess computation. See https://arxiv.org/abs/1903.08008 for details
+DONE loso/M2/hold2023: {'auc': 0.8400318242480238, 'log_loss': 0.5135485919218065, 'brier': 0.17110491643564024, 'accuracy': 0.7478197674418605, 'ece': 0.0919978791569522, 'n': 1376} rhat=1.018 ess_min=373 div=0 in 973s
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 265 seconds.
+DONE loso/M0/hold2024: {'auc': 0.922551889428861, 'log_loss': 0.35862017864070506, 'brier': 0.11495286650885889, 'accuracy': 0.8246153846153846, 'ece': 0.05248700634700694, 'n': 1300} rhat=1.005 ess_min=892 div=0 in 276s
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta, sigma_chase, eff_chase, sigma_bowl, eff_bowl]

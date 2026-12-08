@@ -22,6 +22,7 @@ prior, i.e. shrunk to the grand mean: partial pooling doing its job.
 Outputs: results/fit_M{i}.nc (InferenceData), results/results.json
 (LOO comparison, diagnostics, test-season metrics).
 """
+
 import json
 import os
 
@@ -138,8 +139,10 @@ def main():
         ess_min = float(summ["ess_bulk"].min())
         n_div = int(trace.sample_stats["diverging"].to_numpy().sum())
         tm = test_metrics(trace, Xte, cte, bte, yte)
-        print(f"{name}: rhat_max={rhat_max:.3f} ess_min={ess_min:.0f} "
-              f"diverging={n_div} test={tm}")
+        print(
+            f"{name}: rhat_max={rhat_max:.3f} ess_min={ess_min:.0f} "
+            f"diverging={n_div} test={tm}"
+        )
         out["models"][name] = {
             "rhat_max": rhat_max,
             "ess_min": ess_min,
@@ -147,8 +150,7 @@ def main():
             "test": tm,
             "alpha_mean": float(summ.loc["alpha", "mean"]),
             "beta_means": {
-                f: float(summ.loc[f"beta[{i}]", "mean"])
-                for i, f in enumerate(FEATURES)
+                f: float(summ.loc[f"beta[{i}]", "mean"]) for i, f in enumerate(FEATURES)
             },
         }
 
@@ -177,9 +179,11 @@ def main():
         out["models"][name]["pareto_k_max"] = (
             float(finite.max()) if finite.size else None
         )
-        print(f"{name}: pareto k>0.7: {(k > 0.7).sum()} of {len(k)}, "
-              f"nan: {int(np.isnan(k).sum())}, "
-              f"max (finite): {float(finite.max()):.2f}")
+        print(
+            f"{name}: pareto k>0.7: {(k > 0.7).sum()} of {len(k)}, "
+            f"nan: {int(np.isnan(k).sum())}, "
+            f"max (finite): {float(finite.max()):.2f}"
+        )
 
     with open(os.path.join(RES, "results.json"), "w") as f:
         json.dump(out, f, indent=2)

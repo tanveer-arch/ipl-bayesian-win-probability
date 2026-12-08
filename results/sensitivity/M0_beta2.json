@@ -1,0 +1,63 @@
+{
+  "model": "M0",
+  "sweep": "beta",
+  "beta_sd": 2.0,
+  "sigma_sd": null,
+  "sampling": {
+    "draws": 500,
+    "tune": 500,
+    "chains": 4,
+    "target_accept": 0.9,
+    "seed": 42
+  },
+  "franchises": [
+    "Chennai Super Kings",
+    "Deccan Chargers",
+    "Delhi Capitals",
+    "Gujarat Lions",
+    "Gujarat Titans",
+    "Kochi Tuskers Kerala",
+    "Kolkata Knight Riders",
+    "Lucknow Super Giants",
+    "Mumbai Indians",
+    "Pune Warriors",
+    "Punjab Kings",
+    "Rajasthan Royals",
+    "Rising Pune Supergiant",
+    "Royal Challengers Bengaluru",
+    "Sunrisers Hyderabad"
+  ],
+  "test": {
+    "auc": 0.896925203119628,
+    "log_loss": 0.41274760696677604,
+    "brier": 0.1349714609370707
+  },
+  "diagnostics": {
+    "rhat_max": 1.004,
+    "ess_bulk_min": 1009.1011,
+    "ess_tail_min": 1112.7757,
+    "diverging": 0,
+    "alpha_mean": -0.6834,
+    "beta_means": {
+      "target": 0.4621,
+      "balls_remaining": 1.0847,
+      "runs_needed": -2.353,
+      "crr": 0.0101,
+      "rrr": -7.6845,
+      "wickets_in_hand": 1.0104,
+      "toss_win": 0.1422,
+      "inn1_wickets": -0.0451
+    },
+    "beta_sd_post": {
+      "target": 0.0647,
+      "balls_remaining": 0.1304,
+      "runs_needed": 0.1348,
+      "crr": 0.0305,
+      "rrr": 0.4109,
+      "wickets_in_hand": 0.0457,
+      "toss_win": 0.0218,
+      "inn1_wickets": 0.0262
+    }
+  },
+  "wall_seconds": 257.7
+}

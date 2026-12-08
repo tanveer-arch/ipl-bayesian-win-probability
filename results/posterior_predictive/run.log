@@ -1,0 +1,8 @@
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/arviz/__init__.py:110: MigrationWarning: arviz.InferenceData is no longer available on the arviz package; ArviZ now uses xarray's DataTree for the same role. See the migration guide: https://python.arviz.org/en/latest/user_guide/migration_guide.html#datatree
+  warnings.warn(
+M0: PPC overall obs=0.5407 rep=0.5406 [0.5341, 0.5473] ECE train=0.0189 test=0.0559 port_check=True
+M1: unseen rows=1396 modes mean_p=population=0.443, new=0.445, conditional=0.447
+M1: PPC overall obs=0.5407 rep=0.5406 [0.5340, 0.5471] ECE train=0.0191 test=0.0598 port_check=True
+M2: unseen rows=1396 modes mean_p=population=0.469, new=0.470, conditional=0.434
+M2: PPC overall obs=0.5407 rep=0.5405 [0.5338, 0.5471] ECE train=0.0184 test=0.0648 port_check=True
+wrote /home/hatch/workspace/pymc-ipl-notebook-publish/results/posterior_predictive

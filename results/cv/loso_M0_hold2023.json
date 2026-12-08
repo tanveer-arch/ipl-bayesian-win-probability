@@ -1,0 +1,55 @@
+{
+  "scheme": "loso",
+  "model": "M0",
+  "fold": "hold2023",
+  "fold_desc": "train all seasons except 2023 -> test 2023 (season-heterogeneity check, not forecasting)",
+  "n_train": 21005,
+  "n_test": 1376,
+  "train_seasons": [
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+  ],
+  "test_seasons": [
+    2023
+  ],
+  "sampling": {
+    "tune": 500,
+    "draws": 500,
+    "chains": 4,
+    "target_accept": 0.9,
+    "seed": 42,
+    "log_likelihood": true
+  },
+  "standardisation": "fold-train mean/sd",
+  "diagnostics": {
+    "rhat_max": 1.013,
+    "ess_bulk_min": 994.823,
+    "ess_tail_min": 1181.011,
+    "divergences": 0
+  },
+  "metrics": {
+    "auc": 0.8384245713992403,
+    "log_loss": 0.5026201917431722,
+    "brier": 0.1678338841052436,
+    "accuracy": 0.7565406976744186,
+    "ece": 0.07685762923711201,
+    "n": 1376
+  },
+  "runtime_seconds": 283.5
+}

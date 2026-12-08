@@ -1,0 +1,113 @@
+{
+  "model": "M2",
+  "sweep": "sigma",
+  "beta_sd": 1.0,
+  "sigma_sd": 0.5,
+  "sampling": {
+    "draws": 500,
+    "tune": 500,
+    "chains": 4,
+    "target_accept": 0.9,
+    "seed": 42
+  },
+  "franchises": [
+    "Chennai Super Kings",
+    "Deccan Chargers",
+    "Delhi Capitals",
+    "Gujarat Lions",
+    "Gujarat Titans",
+    "Kochi Tuskers Kerala",
+    "Kolkata Knight Riders",
+    "Lucknow Super Giants",
+    "Mumbai Indians",
+    "Pune Warriors",
+    "Punjab Kings",
+    "Rajasthan Royals",
+    "Rising Pune Supergiant",
+    "Royal Challengers Bengaluru",
+    "Sunrisers Hyderabad"
+  ],
+  "test": {
+    "auc": 0.8856101731719234,
+    "log_loss": 0.43816400854017884,
+    "brier": 0.14410339776733183
+  },
+  "diagnostics": {
+    "rhat_max": 1.0141,
+    "ess_bulk_min": 368.2078,
+    "ess_tail_min": 442.4182,
+    "diverging": 0,
+    "alpha_mean": -0.5216,
+    "beta_means": {
+      "target": 0.2633,
+      "balls_remaining": 1.1188,
+      "runs_needed": -2.4291,
+      "crr": 0.0703,
+      "rrr": -7.0165,
+      "wickets_in_hand": 1.1078,
+      "toss_win": 0.1001,
+      "inn1_wickets": -0.1256
+    },
+    "beta_sd_post": {
+      "target": 0.0742,
+      "balls_remaining": 0.1367,
+      "runs_needed": 0.1439,
+      "crr": 0.0347,
+      "rrr": 0.3776,
+      "wickets_in_hand": 0.0494,
+      "toss_win": 0.0242,
+      "inn1_wickets": 0.0292
+    },
+    "sigma_chase": {
+      "mean": 0.8078984955121141,
+      "sd": 0.14916178941632308,
+      "q025": 0.5672846764180481,
+      "q50": 0.7917265204023258,
+      "q975": 1.147339242705073
+    },
+    "sigma_bowl": {
+      "mean": 0.7716899216034253,
+      "sd": 0.15174334182661506,
+      "q025": 0.5305105681252531,
+      "q50": 0.7526769100619414,
+      "q975": 1.1262800019154928
+    },
+    "eff_chase_mean": [
+      0.9636962901498085,
+      -1.2047367693095243,
+      -0.1349918517245238,
+      1.1404085648191402,
+      -0.019940309361090036,
+      -0.5161469603351317,
+      0.1931944911968654,
+      0.018530956212673106,
+      0.4601409815858435,
+      -1.6830315722876206,
+      0.0617322309690716,
+      0.6059512465452848,
+      0.4457388760463742,
+      0.3120875562253992,
+      -0.5213385943358663
+    ],
+    "eff_chase_sd_across_franchises_of_posterior_mean": 0.729636265005863,
+    "eff_bowl_mean": [
+      -0.4417830427488152,
+      0.07302935013252587,
+      -0.21068547369231533,
+      2.407822464979107,
+      0.015658581889732057,
+      -0.09450620075549263,
+      -0.19657993613037184,
+      -0.004062669153345076,
+      -0.7200336448007593,
+      0.24011514588913854,
+      -0.10525299124866333,
+      -0.23443837762617023,
+      -0.359145210635007,
+      -0.01751664450912004,
+      -0.493761025203482
+    ],
+    "eff_bowl_sd_across_franchises_of_posterior_mean": 0.6881979870291943
+  },
+  "wall_seconds": 668.8
+}

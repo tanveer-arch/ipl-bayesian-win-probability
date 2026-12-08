@@ -8,11 +8,15 @@ The notebook is written so it can be re-run top to bottom:
   scripts/fit_models.py.
 
 Run: python scripts/build_notebook.py
-Output: ipl_bayesian_win_probability.ipynb
+Output: notebooks/exploratory_analysis.ipynb
 """
+
+import os
+
 import nbformat as nbf
 
-NB_PATH = "/home/hatch/workspace/pymc-ipl-notebook/ipl_bayesian_win_probability.ipynb"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+NB_PATH = os.path.join(ROOT, "notebooks", "exploratory_analysis.ipynb")
 
 nb = nbf.v4.new_notebook()
 nb.metadata = {

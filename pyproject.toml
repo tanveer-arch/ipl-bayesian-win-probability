@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ipl-bayes"
+version = "0.1.0"
+description = "Bayesian win-probability models for IPL chases (PyMC)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "Tanveer Rajput" }]
+# Every dependency has a reason (see the comments below). Pinned versions
+# are the ones the original fits were run and verified with (PyMC 6.4.0,
+# ArviZ 1.3.0); lower bounds are the oldest versions the code is known
+# to work with.
+dependencies = [
+    # Bayesian modelling (NUTS sampler, model definition)
+    "pymc==6.4.0",
+    # InferenceData, diagnostics (r-hat, ESS), LOO / model comparison
+    "arviz==1.3.0",
+    # Array computation (standardisation, posterior-draw arithmetic)
+    "numpy>=2.0",
+    # Tabular data loading, validation and manipulation
+    "pandas>=2.0",
+    # Test metrics: AUC, log-loss, Brier score (evaluation.py)
+    "scikit-learn>=1.5",
+    # Plots: calibration / reliability diagrams, trace and forest plots
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+# pytest: unit + integration tests (tests/)
+test = ["pytest>=8.0"]
+# ruff: linting + formatting (ruff check, ruff format --check in CI).
+# Includes the test extra so a dev install can run the full test suite.
+dev = ["ipl-bayes[test]", "ruff>=0.4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+# notebooks/ holds the original executed analysis notebook, a provenance
+# record whose code cells must stay byte-identical apart from the path
+# fixes applied when it was moved. Linting/formatting it would rewrite
+# that record, so it is excluded from ruff.
+exclude = ["notebooks"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "slow: integration tests that sample (tiny models, few draws)",
+]

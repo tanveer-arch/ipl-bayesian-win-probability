@@ -1,0 +1,15 @@
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/arviz/__init__.py:110: MigrationWarning: arviz.InferenceData is no longer available on the arviz package; ArviZ now uses xarray's DataTree for the same role. See the migration guide: https://python.arviz.org/en/latest/user_guide/migration_guide.html#datatree
+  warnings.warn(
+Sampling: [alpha, beta, y]
+M0: mean_p=0.503 frac<0.01=0.0819 frac>0.99=0.0895 win_prop q05-q95=0.123-0.872
+Sampling: [alpha, beta, eff_chase, sigma_chase, y]
+M1: mean_p=0.508 frac<0.01=0.0829 frac>0.99=0.0894 win_prop q05-q95=0.152-0.864
+Sampling: [alpha, beta, eff_bowl, eff_chase, sigma_bowl, sigma_chase, y]
+M2: mean_p=0.511 frac<0.01=0.0976 frac>0.99=0.1091 win_prop q05-q95=0.158-0.877
+Sampling: [alpha, beta, eff_chase, sigma_chase, y]
+M1 sigma=0.5: eff SD median=0.288 (q05-q95 0.018-0.915)
+Sampling: [alpha, beta, eff_chase, sigma_chase, y]
+M1 sigma=1.0: eff SD median=0.577 (q05-q95 0.036-1.830)
+Sampling: [alpha, beta, eff_chase, sigma_chase, y]
+M1 sigma=2.0: eff SD median=1.153 (q05-q95 0.073-3.660)
+wrote /home/hatch/workspace/pymc-ipl-notebook-publish/results/prior_predictive

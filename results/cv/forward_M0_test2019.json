@@ -1,0 +1,48 @@
+{
+  "scheme": "forward",
+  "model": "M0",
+  "fold": "test2019",
+  "fold_desc": "train seasons <= 2018 -> test 2019",
+  "n_train": 12473,
+  "n_test": 1091,
+  "train_seasons": [
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018
+  ],
+  "test_seasons": [
+    2019
+  ],
+  "sampling": {
+    "tune": 500,
+    "draws": 500,
+    "chains": 4,
+    "target_accept": 0.9,
+    "seed": 42,
+    "log_likelihood": true
+  },
+  "standardisation": "fold-train mean/sd",
+  "diagnostics": {
+    "rhat_max": 1.005,
+    "ess_bulk_min": 948.108,
+    "ess_tail_min": 1004.638,
+    "divergences": 0
+  },
+  "metrics": {
+    "auc": 0.8716313999887596,
+    "log_loss": 0.43033259335145163,
+    "brier": 0.14715580464836703,
+    "accuracy": 0.7571035747021082,
+    "ece": 0.07474346347415886,
+    "n": 1091
+  },
+  "runtime_seconds": 97.3
+}

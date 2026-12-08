@@ -1,0 +1,64 @@
+{
+  "scheme": "grouped5",
+  "model": "M0",
+  "fold": "fold3",
+  "fold_desc": "GroupKFold fold 3 on train seasons (match-grouped)",
+  "n_train": 12587,
+  "n_test": 3144,
+  "train_seasons": [
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+  ],
+  "test_seasons": [
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+  ],
+  "sampling": {
+    "tune": 500,
+    "draws": 500,
+    "chains": 4,
+    "target_accept": 0.9,
+    "seed": 42,
+    "log_likelihood": true
+  },
+  "standardisation": "fold-train mean/sd",
+  "diagnostics": {
+    "rhat_max": 1.004,
+    "ess_bulk_min": 882.934,
+    "ess_tail_min": 980.146,
+    "divergences": 0
+  },
+  "metrics": {
+    "auc": 0.8646064922288377,
+    "log_loss": 0.44600896510591914,
+    "brier": 0.1507749235338736,
+    "accuracy": 0.7649491094147582,
+    "ece": 0.04479213843199909,
+    "n": 3144
+  },
+  "runtime_seconds": 207.3
+}

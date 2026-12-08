@@ -1,0 +1,129 @@
+train 15731 rows, test 6650 rows, 15 franchises
+M1_beta1_sigma1: sampling (beta sweep) ...
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta, sigma_chase, eff_chase]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 517 seconds.
+The rhat statistic is larger than 1.01 for some parameters. This indicates problems during sampling. See https://arxiv.org/abs/1903.08008 for details
+The effective sample size per chain is smaller than 100 for some parameters.  A higher number is needed for reliable rhat and ess computation. See https://arxiv.org/abs/1903.08008 for details
+M1_beta1_sigma1: DONE in 532.5s test={'auc': 0.8909001501909054, 'log_loss': 0.42683663497115304, 'brier': 0.1398932822766128} rhat_max=1.013 ess_bulk_min=259 div=0
+M1_beta2_sigma1: sampling (beta sweep) ...
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta, sigma_chase, eff_chase]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 606 seconds.
+The effective sample size per chain is smaller than 100 for some parameters.  A higher number is needed for reliable rhat and ess computation. See https://arxiv.org/abs/1903.08008 for details
+M1_beta2_sigma1: DONE in 631.2s test={'auc': 0.89117302716103, 'log_loss': 0.42565904604869925, 'brier': 0.1395362944724021} rhat_max=1.009 ess_bulk_min=286 div=0
+M1_beta3_sigma1: sampling (beta sweep) ...
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta, sigma_chase, eff_chase]
+train 15731 rows, test 6650 rows, 15 franchises
+M1_beta1_sigma1: SKIP (already exists)
+M1_beta2_sigma1: SKIP (already exists)
+M1_beta3_sigma1: sampling (beta sweep) ...
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta, sigma_chase, eff_chase]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 329 seconds.
+The rhat statistic is larger than 1.01 for some parameters. This indicates problems during sampling. See https://arxiv.org/abs/1903.08008 for details
+The effective sample size per chain is smaller than 100 for some parameters.  A higher number is needed for reliable rhat and ess computation. See https://arxiv.org/abs/1903.08008 for details
+M1_beta3_sigma1: DONE in 357.2s test={'auc': 0.8908793406076397, 'log_loss': 0.42663451503866184, 'brier': 0.13993637870381964} rhat_max=1.018 ess_bulk_min=369 div=0
+M2_beta1_sigma1: sampling (beta sweep) ...
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta, sigma_chase, eff_chase, sigma_bowl, eff_bowl]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 732 seconds.
+The rhat statistic is larger than 1.01 for some parameters. This indicates problems during sampling. See https://arxiv.org/abs/1903.08008 for details
+M2_beta1_sigma1: DONE in 756.7s test={'auc': 0.8857163020465773, 'log_loss': 0.437238576162855, 'brier': 0.14386330740803843} rhat_max=1.015 ess_bulk_min=419 div=0
+M2_beta2_sigma1: sampling (beta sweep) ...
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta, sigma_chase, eff_chase, sigma_bowl, eff_bowl]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 731 seconds.
+The effective sample size per chain is smaller than 100 for some parameters.  A higher number is needed for reliable rhat and ess computation. See https://arxiv.org/abs/1903.08008 for details
+M2_beta2_sigma1: DONE in 749.5s test={'auc': 0.8858117547002515, 'log_loss': 0.4357469837133742, 'brier': 0.1433961210473503} rhat_max=1.010 ess_bulk_min=391 div=0
+M2_beta3_sigma1: sampling (beta sweep) ...
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta, sigma_chase, eff_chase, sigma_bowl, eff_bowl]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 684 seconds.
+The rhat statistic is larger than 1.01 for some parameters. This indicates problems during sampling. See https://arxiv.org/abs/1903.08008 for details
+The effective sample size per chain is smaller than 100 for some parameters.  A higher number is needed for reliable rhat and ess computation. See https://arxiv.org/abs/1903.08008 for details
+M2_beta3_sigma1: DONE in 702.6s test={'auc': 0.886343032408664, 'log_loss': 0.4364859201584281, 'brier': 0.14365573020903982} rhat_max=1.017 ess_bulk_min=353 div=0
+M1_beta1_sigma0.5: sampling (sigma sweep) ...
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta, sigma_chase, eff_chase]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 445 seconds.
+The rhat statistic is larger than 1.01 for some parameters. This indicates problems during sampling. See https://arxiv.org/abs/1903.08008 for details
+The effective sample size per chain is smaller than 100 for some parameters.  A higher number is needed for reliable rhat and ess computation. See https://arxiv.org/abs/1903.08008 for details
+M1_beta1_sigma0.5: DONE in 462.7s test={'auc': 0.8909669218102527, 'log_loss': 0.426559370104289, 'brier': 0.13975845578934004} rhat_max=1.014 ess_bulk_min=219 div=0
+M1_beta1_sigma2: sampling (sigma sweep) ...
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta, sigma_chase, eff_chase]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 504 seconds.
+The effective sample size per chain is smaller than 100 for some parameters.  A higher number is needed for reliable rhat and ess computation. See https://arxiv.org/abs/1903.08008 for details
+M1_beta1_sigma2: DONE in 520.9s test={'auc': 0.8908297595135986, 'log_loss': 0.4272051952684814, 'brier': 0.14002953417357128} rhat_max=1.007 ess_bulk_min=281 div=0
+M2_beta1_sigma0.5: sampling (sigma sweep) ...
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta, sigma_chase, eff_chase, sigma_bowl, eff_bowl]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 650 seconds.
+The rhat statistic is larger than 1.01 for some parameters. This indicates problems during sampling. See https://arxiv.org/abs/1903.08008 for details
+The effective sample size per chain is smaller than 100 for some parameters.  A higher number is needed for reliable rhat and ess computation. See https://arxiv.org/abs/1903.08008 for details
+M2_beta1_sigma0.5: DONE in 668.8s test={'auc': 0.8856101731719234, 'log_loss': 0.43816400854017884, 'brier': 0.14410339776733183} rhat_max=1.014 ess_bulk_min=368 div=0
+M2_beta1_sigma2: sampling (sigma sweep) ...
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta, sigma_chase, eff_chase, sigma_bowl, eff_bowl]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 741 seconds.
+The rhat statistic is larger than 1.01 for some parameters. This indicates problems during sampling. See https://arxiv.org/abs/1903.08008 for details
+The effective sample size per chain is smaller than 100 for some parameters.  A higher number is needed for reliable rhat and ess computation. See https://arxiv.org/abs/1903.08008 for details
+M2_beta1_sigma2: DONE in 754.8s test={'auc': 0.8855631254184537, 'log_loss': 0.43754703082849283, 'brier': 0.14401423353530962} rhat_max=1.020 ess_bulk_min=343 div=0
+M0_beta1: sampling (beta sweep) ...
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 250 seconds.
+M0_beta1: DONE in 264.0s test={'auc': 0.8969225793026074, 'log_loss': 0.4131209693514149, 'brier': 0.13501644908359395} rhat_max=1.007 ess_bulk_min=808 div=0
+M0_beta2: sampling (beta sweep) ...
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 244 seconds.
+M0_beta2: DONE in 257.7s test={'auc': 0.896925203119628, 'log_loss': 0.41274760696677604, 'brier': 0.1349714609370707} rhat_max=1.004 ess_bulk_min=1009 div=0
+M0_beta3: sampling (beta sweep) ...
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 247 seconds.
+M0_beta3: DONE in 261.4s test={'auc': 0.8968755315491377, 'log_loss': 0.41277264970226574, 'brier': 0.13499585143111453} rhat_max=1.005 ess_bulk_min=966 div=0
+ALL DONE: 13 variants -> /home/hatch/workspace/pymc-ipl-notebook-publish/results/sensitivity

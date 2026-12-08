@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "ipl-bayesian-win-probability"
+abstract: >-
+  Bayesian win-probability models for IPL chases: pooled, hierarchical
+  (chasing-team) and crossed (chasing + bowling) Bernoulli-logit models
+  in PyMC, with LOO comparison and a season-based held-out evaluation.
+authors:
+  - family-names: Rajput
+    given-names: Tanveer
+date-released: 2026-12-08
+year: 2026
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/tanveer-arch/ipl-bayesian-win-probability"
+url: "https://github.com/tanveer-arch/ipl-bayesian-win-probability"
+keywords:
+  - Bayesian modelling
+  - PyMC
+  - IPL
+  - cricket
+  - hierarchical model
+  - win probability
