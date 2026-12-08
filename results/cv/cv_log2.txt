@@ -1,0 +1,45 @@
+rows=22381 train=15731
+SKIP grouped5/M0/fold0: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M0_fold0.json exists
+SKIP grouped5/M1/fold0: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M1_fold0.json exists
+SKIP grouped5/M2/fold0: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M2_fold0.json exists
+SKIP grouped5/M0/fold1: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M0_fold1.json exists
+SKIP grouped5/M1/fold1: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M1_fold1.json exists
+SKIP grouped5/M2/fold1: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M2_fold1.json exists
+SKIP grouped5/M0/fold2: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M0_fold2.json exists
+SKIP grouped5/M1/fold2: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M1_fold2.json exists
+SKIP grouped5/M2/fold2: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M2_fold2.json exists
+SKIP grouped5/M0/fold3: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M0_fold3.json exists
+SKIP grouped5/M1/fold3: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M1_fold3.json exists
+SKIP grouped5/M2/fold3: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M2_fold3.json exists
+SKIP grouped5/M0/fold4: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M0_fold4.json exists
+SKIP grouped5/M1/fold4: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M1_fold4.json exists
+SKIP grouped5/M2/fold4: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/grouped5_M2_fold4.json exists
+SKIP forward/M0/test2019: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/forward_M0_test2019.json exists
+SKIP forward/M2/test2019: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/forward_M2_test2019.json exists
+SKIP forward/M0/test2020: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/forward_M0_test2020.json exists
+SKIP forward/M2/test2020: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/forward_M2_test2020.json exists
+SKIP forward/M0/test2021: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/forward_M0_test2021.json exists
+SKIP forward/M2/test2021: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/forward_M2_test2021.json exists
+SKIP loso/M0/hold2022: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/loso_M0_hold2022.json exists
+SKIP loso/M2/hold2022: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/loso_M2_hold2022.json exists
+SKIP loso/M0/hold2023: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/loso_M0_hold2023.json exists
+SKIP loso/M2/hold2023: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/loso_M2_hold2023.json exists
+SKIP loso/M0/hold2024: /home/hatch/workspace/pymc-ipl-notebook-publish/results/cv/loso_M0_hold2024.json exists
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta, sigma_chase, eff_chase, sigma_bowl, eff_bowl]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 902 seconds.
+The rhat statistic is larger than 1.01 for some parameters. This indicates problems during sampling. See https://arxiv.org/abs/1903.08008 for details
+DONE loso/M2/hold2024: {'auc': 0.927025606047688, 'log_loss': 0.3472972414872308, 'brier': 0.11058980800122714, 'accuracy': 0.8384615384615385, 'ece': 0.03171902458875968, 'n': 1300} rhat=1.020 ess_min=431 div=0 in 924s
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta]
+/home/hatch/workspace/pymc-venv/lib/python3.12/site-packages/pymc/sampling/mcmc.py:1185: FutureWarning: Passing `log_likelihood` via `idata_kwargs` is deprecated and will be removed in future versions. Call `pm.compute_log_likelihood(idata)` instead.
+  return _sample_return(
+Sampling 4 chains for 500 tune and 500 draw iterations (2_000 + 2_000 draws total) took 301 seconds.
+DONE loso/M0/hold2025: {'auc': 0.8969371786273195, 'log_loss': 0.40071706755971703, 'brier': 0.13137517639127239, 'accuracy': 0.7996882307092751, 'ece': 0.037840350002737354, 'n': 1283} rhat=1.004 ess_min=952 div=0 in 315s
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 2 jobs)
+NUTS: [alpha, beta, sigma_chase, eff_chase, sigma_bowl, eff_bowl]

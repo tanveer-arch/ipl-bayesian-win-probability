@@ -1420,6 +1420,116 @@
   },
   {
     "scheme": "loso",
+    "model": "M0",
+    "fold": "hold2025",
+    "fold_desc": "train all seasons except 2025 -> test 2025 (season-heterogeneity check, not forecasting)",
+    "n_train": 21098,
+    "n_test": 1283,
+    "train_seasons": [
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2026
+    ],
+    "test_seasons": [
+      2025
+    ],
+    "sampling": {
+      "tune": 500,
+      "draws": 500,
+      "chains": 4,
+      "target_accept": 0.9,
+      "seed": 42,
+      "log_likelihood": true
+    },
+    "standardisation": "fold-train mean/sd",
+    "diagnostics": {
+      "rhat_max": 1.004,
+      "ess_bulk_min": 951.502,
+      "ess_tail_min": 1180.406,
+      "divergences": 0
+    },
+    "metrics": {
+      "auc": 0.8969371786273195,
+      "log_loss": 0.40071706755971703,
+      "brier": 0.13137517639127239,
+      "accuracy": 0.7996882307092751,
+      "ece": 0.037840350002737354,
+      "n": 1283
+    },
+    "runtime_seconds": 315.0
+  },
+  {
+    "scheme": "loso",
+    "model": "M0",
+    "fold": "hold2026",
+    "fold_desc": "train all seasons except 2026 -> test 2026 (season-heterogeneity check, not forecasting)",
+    "n_train": 21088,
+    "n_test": 1293,
+    "train_seasons": [
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "test_seasons": [
+      2026
+    ],
+    "sampling": {
+      "tune": 500,
+      "draws": 500,
+      "chains": 4,
+      "target_accept": 0.9,
+      "seed": 42,
+      "log_likelihood": true
+    },
+    "standardisation": "fold-train mean/sd",
+    "diagnostics": {
+      "rhat_max": 1.003,
+      "ess_bulk_min": 942.087,
+      "ess_tail_min": 978.661,
+      "divergences": 0
+    },
+    "metrics": {
+      "auc": 0.9521270561542825,
+      "log_loss": 0.3675710409428887,
+      "brier": 0.11880563590802688,
+      "accuracy": 0.8213457076566125,
+      "ece": 0.14422134623998323,
+      "n": 1293
+    },
+    "runtime_seconds": 180.5
+  },
+  {
+    "scheme": "loso",
     "model": "M2",
     "fold": "hold2022",
     "fold_desc": "train all seasons except 2022 -> test 2022 (season-heterogeneity check, not forecasting)",
@@ -1527,5 +1637,170 @@
       "n": 1376
     },
     "runtime_seconds": 973.4
+  },
+  {
+    "scheme": "loso",
+    "model": "M2",
+    "fold": "hold2024",
+    "fold_desc": "train all seasons except 2024 -> test 2024 (season-heterogeneity check, not forecasting)",
+    "n_train": 21081,
+    "n_test": 1300,
+    "train_seasons": [
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2025,
+      2026
+    ],
+    "test_seasons": [
+      2024
+    ],
+    "sampling": {
+      "tune": 500,
+      "draws": 500,
+      "chains": 4,
+      "target_accept": 0.9,
+      "seed": 42,
+      "log_likelihood": true
+    },
+    "standardisation": "fold-train mean/sd",
+    "diagnostics": {
+      "rhat_max": 1.02,
+      "ess_bulk_min": 431.171,
+      "ess_tail_min": 508.735,
+      "divergences": 0
+    },
+    "metrics": {
+      "auc": 0.927025606047688,
+      "log_loss": 0.3472972414872308,
+      "brier": 0.11058980800122714,
+      "accuracy": 0.8384615384615385,
+      "ece": 0.03171902458875968,
+      "n": 1300
+    },
+    "runtime_seconds": 923.6
+  },
+  {
+    "scheme": "loso",
+    "model": "M2",
+    "fold": "hold2025",
+    "fold_desc": "train all seasons except 2025 -> test 2025 (season-heterogeneity check, not forecasting)",
+    "n_train": 21098,
+    "n_test": 1283,
+    "train_seasons": [
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2026
+    ],
+    "test_seasons": [
+      2025
+    ],
+    "sampling": {
+      "tune": 500,
+      "draws": 500,
+      "chains": 4,
+      "target_accept": 0.9,
+      "seed": 42,
+      "log_likelihood": true
+    },
+    "standardisation": "fold-train mean/sd",
+    "diagnostics": {
+      "rhat_max": 1.011,
+      "ess_bulk_min": 504.68,
+      "ess_tail_min": 599.838,
+      "divergences": 0
+    },
+    "metrics": {
+      "auc": 0.8778808114386804,
+      "log_loss": 0.4457480202043396,
+      "brier": 0.1437250712697766,
+      "accuracy": 0.7911145752143414,
+      "ece": 0.050004070958518484,
+      "n": 1283
+    },
+    "runtime_seconds": 583.4
+  },
+  {
+    "scheme": "loso",
+    "model": "M2",
+    "fold": "hold2026",
+    "fold_desc": "train all seasons except 2026 -> test 2026 (season-heterogeneity check, not forecasting)",
+    "n_train": 21088,
+    "n_test": 1293,
+    "train_seasons": [
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "test_seasons": [
+      2026
+    ],
+    "sampling": {
+      "tune": 500,
+      "draws": 500,
+      "chains": 4,
+      "target_accept": 0.9,
+      "seed": 42,
+      "log_likelihood": true
+    },
+    "standardisation": "fold-train mean/sd",
+    "diagnostics": {
+      "rhat_max": 1.01,
+      "ess_bulk_min": 354.234,
+      "ess_tail_min": 431.816,
+      "divergences": 0
+    },
+    "metrics": {
+      "auc": 0.9314598050843087,
+      "log_loss": 0.4100410540374606,
+      "brier": 0.13522236168985613,
+      "accuracy": 0.7981438515081206,
+      "ece": 0.1484307863011673,
+      "n": 1293
+    },
+    "runtime_seconds": 523.4
   }
 ]

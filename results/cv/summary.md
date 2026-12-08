@@ -2,7 +2,7 @@
 
 Sampling for every refit: tune=500, draws=500, chains=4, target_accept=0.9, seed=42, `log_likelihood=True`; model = original `scripts/fit_models.py::build_model`; features standardised with fold-train mean/sd; metrics on posterior-mean probabilities. Full traces NOT saved.
 
-Fits completed: 26 of 31 planned (grouped5: 15/15, forward: 6/6, loso: 5/10).
+Fits completed: 31 of 31 planned (grouped5: 15/15, forward: 6/6, loso: 10/10).
 
 ## grouped5 — Match-grouped 5-fold CV on train seasons only (GroupKFold on match_id; 15 fits planned)
 
@@ -57,15 +57,20 @@ Per-model mean (std) over completed folds:
 | M0 | hold2022 | 0.8925 | 0.4161 | 0.1347 | 0.8040 | 0.0338 | 1398 | 1.0050 | 1058 | 0 | 662.6000 |
 | M0 | hold2023 | 0.8384 | 0.5026 | 0.1678 | 0.7565 | 0.0769 | 1376 | 1.0130 | 995 | 0 | 283.5000 |
 | M0 | hold2024 | 0.9226 | 0.3586 | 0.1150 | 0.8246 | 0.0525 | 1300 | 1.0050 | 892 | 0 | 275.9000 |
+| M0 | hold2025 | 0.8969 | 0.4007 | 0.1314 | 0.7997 | 0.0378 | 1283 | 1.0040 | 952 | 0 | 315.0000 |
+| M0 | hold2026 | 0.9521 | 0.3676 | 0.1188 | 0.8213 | 0.1442 | 1293 | 1.0030 | 942 | 0 | 180.5000 |
 | M2 | hold2022 | 0.8942 | 0.4115 | 0.1338 | 0.8069 | 0.0359 | 1398 | 1.0140 | 377 | 0 | 1319.9000 |
 | M2 | hold2023 | 0.8400 | 0.5135 | 0.1711 | 0.7478 | 0.0920 | 1376 | 1.0180 | 373 | 0 | 973.4000 |
+| M2 | hold2024 | 0.9270 | 0.3473 | 0.1106 | 0.8385 | 0.0317 | 1300 | 1.0200 | 431 | 0 | 923.6000 |
+| M2 | hold2025 | 0.8779 | 0.4457 | 0.1437 | 0.7911 | 0.0500 | 1283 | 1.0110 | 505 | 0 | 583.4000 |
+| M2 | hold2026 | 0.9315 | 0.4100 | 0.1352 | 0.7981 | 0.1484 | 1293 | 1.0100 | 354 | 0 | 523.4000 |
 
 Per-model mean (std) over completed folds:
 
 | model | auc_mean | auc_std | log_loss_mean | log_loss_std | brier_mean | brier_std | accuracy_mean | accuracy_std | ece_mean | ece_std |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| M0 | 0.8845 | 0.0426 | 0.4258 | 0.0725 | 0.1391 | 0.0267 | 0.7951 | 0.0349 | 0.0544 | 0.0216 |
-| M2 | 0.8671 | 0.0383 | 0.4625 | 0.0722 | 0.1525 | 0.0264 | 0.7773 | 0.0418 | 0.0639 | 0.0397 |
+| M0 | 0.9005 | 0.0421 | 0.4091 | 0.0573 | 0.1335 | 0.0209 | 0.8012 | 0.0272 | 0.0690 | 0.0453 |
+| M2 | 0.8941 | 0.0376 | 0.4256 | 0.0606 | 0.1389 | 0.0218 | 0.7965 | 0.0327 | 0.0716 | 0.0491 |
 
 ## Notes
 

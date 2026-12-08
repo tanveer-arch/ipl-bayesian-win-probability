@@ -187,11 +187,11 @@ via `prediction_summary` (mean 95% interval widths 0.036 / 0.131 /
 posterior-mean summaries, and are still quoted as such.
 
 ### A19. No match-grouped, season-based, or forward-chaining validation exists yet. A random row split would leak (same match in train and test) and must never be used without addressing it.
-**Superseded.** All three now exist under `results/cv/` (22 of 31
+**Superseded.** All three now exist under `results/cv/` (31 of 31
 planned refits complete: match-grouped 5-fold 15/15, forward chaining
-6/6, leave-one-season-out 1/10). A random row split is still never
-used. See `docs/validation.md` for the numbers and the incomplete
-schemes.
+6/6, leave-one-season-out 10/10). A random row split is still never
+used. See `docs/validation.md` for the numbers; the remaining gap is
+that no M1 forward-chaining or LOSO fits exist.
 
 ## Reproducibility gaps (audit §3.20–25)
 

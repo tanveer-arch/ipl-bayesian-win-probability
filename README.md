@@ -97,7 +97,7 @@ The honest conclusion: team effects are real in-sample but do not transfer acros
 │   ├── results.json                # PROVENANCE — never modified
 │   ├── fit_M{0,1,2}.nc             # saved traces, ~1.5 GB, gitignored (see §14)
 │   ├── diagnostics/                # calibration, ROC, LOO comparison, metrics JSON
-│   ├── cv/                         # per-fold JSONs + summary (22 of 31 fits complete)
+│   ├── cv/                         # per-fold JSONs + summary (31 of 31 fits complete)
 │   ├── sensitivity/                # prior sensitivity refits
 │   ├── prior_predictive/           # prior predictive summaries + figures
 │   ├── posterior_predictive/       # posterior predictive summaries + figures
@@ -160,7 +160,7 @@ The headline evaluation is the **season holdout** (train ≤2021, test ≥2022):
 
 - **Match-grouped 5-fold CV** (GroupKFold on `match_id`, train seasons only; 15/15 fits complete): mean AUC M0 0.884 ± 0.017, M1 0.888 ± 0.019, M2 0.880 ± 0.021. Inside the training window the hierarchy helps — M1 is best on AUC, log-loss and Brier.
 - **Forward-chaining CV** (train ≤2018 → test 2019, ≤2019 → 2020, ≤2020 → 2021; 6/6 fits complete, M0 and M2): mean AUC M0 0.885, M2 0.879; M2's calibration is worse in every fold. The transport failure appears before 2022. No M1 forward fits were run.
-- **Leave-one-season-out** over 2022–2026: **3 of 10 fits complete** (M0 holding out 2022: AUC 0.893; M0 holding out 2023: AUC 0.838; M2 holding out 2022: AUC 0.894). The CV job was still running when this was written. Not a completed evaluation; do not quote it as one.
+- **Leave-one-season-out** over 2022–2026: **10 of 10 fits complete** — mean AUC M0 0.901, M2 0.894; per-season AUCs span 0.838 (2023, hardest) to 0.952 (2026, easiest on AUC but worst-calibrated, ECE 0.144/0.148). Season heterogeneity is real; M0 beats M2 on every mean metric, as on the headline holdout. A season-heterogeneity check, not a forecasting evaluation (training contains seasons after the held-out one). No M1 LOSO fits exist.
 - **LOO-CV** on the training rows ranks the models the other way (M2 −6100, M1 −6200, M0 −6500 elpd). Both computations are correct; they answer different questions, and the season holdout is the headline because it tests future seasons. Full discussion, including the calibration findings and the `az.loo`-vs-`az.compare` Pareto-k discrepancy (direct `az.loo` gives k>0.7 counts 1/2/5 and unrounded elpd −6535/−6221/−6080; `results.json` values are canonical), is in `docs/validation.md`.
 
 ## 10. Diagnostics
@@ -258,7 +258,7 @@ Tests use synthetic data only. No full NUTS fit runs in the test suite: unit tes
 - **`rrr` untransformed.** The required run rate is extremely skewed (max 792); standardising it without transformation lets outliers stretch the scale, and `β_rrr` (≈ −6.9 to −7.9 depending on the prior) is partly a prior artefact.
 - **Calibration.** Test-season probabilities are systematically too low by ~5–6 points on average (up to ~10 for balanced games). Do not quote absolute probabilities without that caveat.
 - **Coefficients are not causal.** The features are algebraically linked, so `β` values are conditional associations, not causal effects.
-- **M3 is not reliable** (R-hat max 1.0129, minimum bulk ESS 317, trace not saved) and **LOSO CV is 5 of 10 fits complete** (and still running). Neither supports a conclusion.
+- **M3 is not reliable** (R-hat max 1.0129, minimum bulk ESS 317, trace not saved) and **LOSO has no M1 fits**, so the LOSO comparison covers M0 vs M2 only.
 - **Prior predictive checks were retrospective.** The priors are wide, not weakly informative; the description should not be repeated.
 
 Every assumption, with whether it is tested or a limitation: `docs/model_assumptions.md`.
@@ -270,4 +270,4 @@ Every assumption, with whether it is tested or a limitation: `docs/model_assumpt
 - **M3 follow-up.** The random-walk idea is not dead — the implementation is what failed. Options: a tighter `σ_walk` prior (the fitted walk scale of 1.37 is implausibly large), partial pooling of the walk across franchises, a mean-reverting (AR(1)) rather than random-walk evolution, or a bowling-side walk. Any retry needs a saved trace and a full diagnostic report before its test metrics are quoted.
 - **Match-level structure.** A match random effect (or match-grouped likelihood / leave-one-match-out LOO) to handle the within-match correlation honestly instead of only in validation.
 - **Recalibration.** Fit a calibration correction (intercept shift or Platt scaling) on pre-2022 seasons only and validate it on the holdout — never fitted on the test seasons themselves.
-- **Complete the CV programme.** The remaining 5 LOSO fits and the missing M1 forward-chaining fits (26 of 31 complete at the time of writing), so season heterogeneity can actually be measured.
+- **Complete the CV programme.** LOSO is now 10/10 complete (31 of 31 fits); the remaining gap is the missing M1 forward-chaining and M1 LOSO fits, so the model comparison covers all three models across every scheme.

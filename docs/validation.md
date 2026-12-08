@@ -126,31 +126,45 @@ than 2024?), **not** forecasting ability, because the training set
 contains the future relative to the held-out season. Ten fits are
 planned in total (per `scripts/summarize_cv.py`).
 
-**Status: 5 of 10 fits complete** (as of writing; the CV job was still
-running, so this count will grow — re-run
-`scripts/summarize_cv.py` for the current state). The completed fits:
+**Status: all 10 fits complete.** The completed fits:
 
 | Model | Held-out season | AUC | Log-loss | Brier | Accuracy | ECE | n |
 |---|---|---|---|---|---|---|---|
 | M0 | 2022 | 0.893 | 0.416 | 0.135 | 0.804 | 0.034 | 1,398 |
 | M0 | 2023 | 0.838 | 0.503 | 0.168 | 0.757 | 0.077 | 1,376 |
 | M0 | 2024 | 0.923 | 0.359 | 0.115 | 0.825 | 0.052 | 1,300 |
+| M0 | 2025 | 0.897 | 0.401 | 0.131 | 0.800 | 0.038 | 1,283 |
+| M0 | 2026 | 0.952 | 0.368 | 0.119 | 0.821 | 0.144 | 1,293 |
 | M2 | 2022 | 0.894 | 0.412 | 0.134 | 0.807 | 0.036 | 1,398 |
 | M2 | 2023 | 0.840 | 0.514 | 0.171 | 0.748 | 0.092 | 1,376 |
+| M2 | 2024 | 0.927 | 0.347 | 0.111 | 0.838 | 0.032 | 1,300 |
+| M2 | 2025 | 0.878 | 0.446 | 0.144 | 0.791 | 0.050 | 1,283 |
+| M2 | 2026 | 0.931 | 0.410 | 0.135 | 0.798 | 0.148 | 1,293 |
 
-Diagnostics are clean (R-hat max 1.005–1.018, 0 divergences). Two
-things are already visible. First, the two 2022 fits agree closely
-(M0 AUC 0.893 vs M2 0.894; ECE 0.034 vs 0.036) — on that season the
-models are interchangeable. Second, holding out 2023 drops sharply
-for *both* models (M0 AUC 0.838, M2 0.840; log-loss 0.503/0.514;
-ECE 0.077/0.092), while holding out 2024 is the easiest season yet
-for M0 (AUC 0.923, log-loss 0.359): season AUCs span 0.838–0.923,
-so season heterogeneity is real and a single holdout season is not
-the whole story. What is *not* visible yet is whether M1 (for which
-no LOSO fit exists at all) shares the pattern, or how 2025–2026
-behave. **Do not quote LOSO as a completed evaluation.** The
-remaining 5 fits are unfinished work, not missing evidence for a
-conclusion drawn elsewhere.
+Mean over the five held-out seasons: M0 AUC 0.901 ± 0.042, log-loss
+0.409, Brier 0.134, ECE 0.069; M2 AUC 0.894 ± 0.038, log-loss 0.426,
+Brier 0.139, ECE 0.072. Diagnostics are clean (R-hat max 1.003–1.020,
+minimum bulk ESS 354–1058, 0 divergences). Two things are visible.
+First, the two 2022 fits agree closely (M0 AUC 0.893 vs M2 0.894;
+ECE 0.034 vs 0.036) — on that season the models are interchangeable.
+Second, holding out 2023 drops sharply for *both* models (M0 AUC
+0.838, M2 0.840; log-loss 0.503/0.514; ECE 0.077/0.092), while
+holding out 2026 is the easiest season yet on AUC for both (M0 0.952,
+M2 0.931): season AUCs span 0.838–0.952, so season heterogeneity is
+real and a single holdout season is not the whole story. M0 beats M2
+on every mean metric, as on the headline holdout — but the
+per-season picture is messier: M2 wins 2022 and 2024 on AUC (0.894
+vs 0.893; 0.927 vs 0.923), M0 wins 2023, 2025 and 2026. And 2026,
+the easiest season on AUC, is the worst-calibrated for both models
+(ECE 0.144/0.148, against 0.032–0.092 elsewhere): high ranking
+accuracy and poor calibration coexist in that season, the same
+level-shift miscalibration documented in §6. What is *not* visible
+is whether M1 (for which no LOSO fit exists at all) shares the
+pattern. LOSO remains a season-heterogeneity check, not a
+forecasting evaluation — the training set contains seasons after the
+held-out one — but it is now a *complete* one: all 10 planned fits
+exist, and the M0 > M2 ordering on mean AUC, log-loss and Brier
+agrees with the headline holdout.
 
 ## 5. The LOO-vs-test tension
 
@@ -279,10 +293,10 @@ within 1e-9.
   test metrics cannot be port-checked. It is reported as a cautionary
   result (test AUC 0.835, log-loss 0.500, Brier 0.169), not as a
   validated model.
-- **No M1 forward-chaining fits and only 5 of 10 LOSO fits**
-  exist (see §§3–4). The CV programme is 26 of 31 fits complete,
-  and the CV job was still running when this was written — re-run
-  `scripts/summarize_cv.py` for the current count.
+- **No M1 forward-chaining fits and no M1 LOSO fits** exist
+  (see §§3–4). The CV programme is 31 of 31 fits complete; the
+  missing M1 fits were never part of the 31 planned fits, so the
+  model comparison across CV schemes covers M0 vs M2 only.
 - **No match-grouped LOO** (leave-one-match-out) was computed; the
   row-wise LOO standard errors remain optimistic (see §5 and
   `docs/model_assumptions.md` A17).
