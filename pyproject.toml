@@ -44,7 +44,7 @@ where = ["src"]
 # record whose code cells must stay byte-identical apart from the path
 # fixes applied when it was moved. Linting/formatting it would rewrite
 # that record, so it is excluded from ruff.
-exclude = ["notebooks"]
+exclude = ["notebooks", "ipl_bayesian_win_probability.ipynb"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
